@@ -1,0 +1,25 @@
+{
+  "name": "reelrange-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "vue": "^3",
+    "pinia": "^2",
+    "axios": "^1"
+  },
+  "devDependencies": {
+    "vite": "^6",
+    "@vitejs/plugin-vue": "^5",
+    "vue-tsc": "^2.2",
+    "typescript": "~5.7.3",
+    "tailwindcss": "^3.4",
+    "postcss": "^8",
+    "autoprefixer": "^10",
+    "vitest": "^4.1.12"
+  }
+}
